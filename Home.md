@@ -11,3 +11,13 @@ Constructed from angles Ypr, rotations are applied in inverse, i.e.
 <!---
 [//]: # $$ R(\psi=Yaw, \theta=Pitch, \phi=Roll) \doteq R_\psi\cdot R_\theta\cdot R_\phi $$
 -->
+
+## Notes
+
+Factor hierarchy: NonlinearFactor --> NoiseModelFactor --> etc. 
+
+#### NonlinearFactor 
+Requires linearize()
+
+#### NoiseModelFactor
+Requires whitenedError
