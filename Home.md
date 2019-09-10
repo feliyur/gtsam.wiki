@@ -17,7 +17,8 @@ Constructed from angles Ypr, rotations are applied in inverse, i.e.
 #### Auto-grad
 Seems that auto-diff. w.r.t. pose uses (Lie algebra) approximation that is only correct around 0 (unit rotation at origin). Need to check. 
 
-#### Factor hierarchy: NonlinearFactor --> NoiseModelFactor --> etc. 
+#### Factor hierarchy
+NonlinearFactor --> NoiseModelFactor --> etc. 
 
 ##### NonlinearFactor 
 Requires linearize()
