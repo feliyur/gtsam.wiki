@@ -3,6 +3,15 @@
 ### Pose3: 
 By default, representation order is yaw-pitch-roll-x-y-z, such is also the order in covariance matrix / marginals. 
 
+for pose transformations: 
+
+<dl>
+  <dt>translation</dt>
+  <dd>Location of pose (p) in global(g) </dd>
+</dl>
+
+<img src="https://latex.codecogs.com/svg.latex?t_{g\to p}^g&space;" />
+
 ### Rot3: 
 Constructed from angles Ypr, rotations are applied in inverse, i.e. 
 
