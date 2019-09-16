@@ -10,7 +10,7 @@ for pose transformations:
   <dd>Location of pose (p) in global(g) </dd>
 </dl>
 
-<img src="https://latex.codecogs.com/svg.latex?t_{g\to p}^g&space;" />
+<img src="https://latex.codecogs.com/svg.latex?t_{g\to p}^g" />
 
 ### Rot3: 
 Constructed from angles Ypr, rotations are applied in inverse, i.e. 
